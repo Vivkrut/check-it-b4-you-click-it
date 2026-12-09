@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff8e9">
+    <meta
+      name="description"
+      data-i18n-content="metaDescription"
+      content="A playful bilingual space to build everyday scam-spotting smarts. Pause, check, then click."
+    >
+    <title>CHECK IT B4 YOU CLICK IT — Think Before You Click</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <script defer src="js/language.js"></script>
+    <script defer src="js/navigation.js"></script>
+    <script defer src="data/lessons-en.js"></script>
+    <script defer src="data/lessons-hi.js"></script>
+    <script defer src="data/scenarios-en.js"></script>
+    <script defer src="data/scenarios-hi.js"></script>
+    <script defer src="js/progress.js"></script>
+    <script defer src="js/learning.js"></script>
+    <script defer src="js/game.js"></script>
+    <script defer src="js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content" data-i18n="skipToContent">Skip to content</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a
+          class="brand"
+          href="#home"
+          aria-label="CHECK IT B4 YOU CLICK IT — Home"
+          data-i18n-aria-label="brandHomeLabel"
+        >
+          <span class="brand-mark" aria-hidden="true"><span>C<span>.</span></span></span>
+          <span class="brand-copy">
+            <strong>CHECK IT B4 YOU CLICK IT</strong>
+            <span data-i18n="tagline">Think before you click</span>
+          </span>
+        </a>
+
+        <button
+          class="menu-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="primary-navigation"
+          aria-label="Toggle navigation"
+          data-i18n-aria-label="toggleNavigation"
+        >
+          <span class="menu-toggle-lines" aria-hidden="true"><span></span><span></span></span>
+        </button>
+
+        <nav
+          class="primary-navigation"
+          id="primary-navigation"
+          aria-label="Primary navigation"
+          data-i18n-aria-label="primaryNavigation"
+        >
+          <a class="nav-link" href="#home" data-route="home" data-i18n="navHome">Home</a>
+          <a class="nav-link" href="#learn" data-route="learn" data-i18n="navLearn">Learn</a>
+          <a class="nav-link" href="#game" data-route="game" data-i18n="navGame">Game</a>
+          <a class="nav-link" href="#progress" data-route="progress" data-i18n="navProgress">Progress</a>
+        </nav>
+
+        <div
+          class="language-switch"
+          role="group"
+          aria-label="Choose language"
+          data-i18n-aria-label="chooseLanguage"
+        >
+          <button class="language-button" type="button" data-language="en" aria-pressed="true">EN</button>
+          <span class="language-divider" aria-hidden="true"></span>
+          <button class="language-button" type="button" data-language="hi" aria-pressed="false">हिंदी</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="main-content" id="main-content" tabindex="-1">
+      <section class="page-view" data-page="home" aria-labelledby="home-title">
+        <div class="home-hero">
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="homeEyebrow">A LITTLE PAUSE GOES A LONG WAY</span></p>
+            <h1 id="home-title" data-i18n="homeTitle">Pause. Check. Then click with confidence!</h1>
+            <p class="hero-lead" data-i18n="homeLead">
+              Learn to spot online scams with bite-sized lessons and playful message challenges. Made for everyday internet users, in English and Hindi.
+            </p>
+            <div class="hero-actions" aria-label="Choose what to do next" data-i18n-aria-label="heroActions">
+              <a class="button button-primary" href="#learn"><span data-i18n="startLearning">Start learning</span><span class="button-arrow" aria-hidden="true">↗</span></a>
+              <a class="button button-secondary" href="#game"><span data-i18n="playGame">Play a game</span><span class="button-arrow" aria-hidden="true">↗</span></a>
+            </div>
+            <p class="hero-note"><span class="note-check" aria-hidden="true">✓</span><span data-i18n="heroNote">No account. No real links. Just useful practice.</span></p>
+          </div>
+
+          <div class="hero-art">
+            <span class="art-sticker" data-i18n="previewSticker">SPOT THE CLUE!</span>
+            <article class="message-preview" aria-labelledby="preview-title">
+              <div class="preview-header">
+                <span class="preview-avatar" aria-hidden="true">N</span>
+                <span class="preview-sender">
+                  <strong id="preview-title" data-i18n="previewSender">Nagrik Demo Bank</strong>
+                  <span data-i18n="previewSenderNote">Fictional sender</span>
+                </span>
+                <span class="preview-time" data-i18n="previewTime">Just now</span>
+              </div>
+              <div class="preview-labels">
+                <span class="preview-channel" data-i18n="previewChannel">SIMULATED SMS</span>
+                <span class="preview-fiction" data-i18n="previewFiction">Made-up example</span>
+              </div>
+              <div class="message-bubble">
+                <p data-i18n="previewMessage">Your account will pause today. Send us your OTP now to keep using it.</p>
+              </div>
+              <div class="preview-clue">
+                <span class="clue-mark" aria-hidden="true">!</span>
+                <span>
+                  <strong data-i18n="previewClueTitle">That’s a red flag</strong>
+                  <span data-i18n="previewClue">A real bank will never ask you to share an OTP.</span>
+                </span>
+              </div>
+              <p class="preview-safety" data-i18n="previewSafety">This is only a learning example. Never share your codes.</p>
+            </article>
+            <span class="art-spark art-spark-one" aria-hidden="true"></span>
+            <span class="art-spark art-spark-two" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <section class="roadmap-section" aria-labelledby="roadmap-title">
+          <div class="section-heading">
+            <p class="card-kicker" data-i18n="roadmapKicker">A FEW THINGS WE’RE MAKING</p>
+            <h2 id="roadmap-title" data-i18n="roadmapTitle">Little by little, you’ll get scam-smarter.</h2>
+          </div>
+          <ul class="roadmap-grid">
+            <li class="roadmap-card roadmap-card-lessons">
+              <span class="roadmap-value">12</span>
+              <span class="roadmap-label" data-i18n="roadmapLessons">bite-sized lessons · ready to explore</span>
+            </li>
+            <li class="roadmap-card roadmap-card-scenarios">
+              <span class="roadmap-value">60+</span>
+              <span class="roadmap-label" data-i18n="roadmapScenarios">fictional scenarios · ready to explore</span>
+            </li>
+            <li class="roadmap-card roadmap-card-languages">
+              <span class="roadmap-value">EN + हिंदी</span>
+              <span class="roadmap-label" data-i18n="roadmapLanguages">two languages, side by side</span>
+            </li>
+            <li class="roadmap-card roadmap-card-account">
+              <span class="roadmap-value" data-i18n="roadmapNoAccount">No sign-up</span>
+              <span class="roadmap-label" data-i18n="roadmapSelfPaced">learn and play at your own pace</span>
+            </li>
+          </ul>
+        </section>
+
+        <section class="mode-section" aria-labelledby="modes-title">
+          <div class="section-heading">
+            <p class="card-kicker" data-i18n="modesKicker">TWO WAYS TO GET SHARPER</p>
+            <h2 id="modes-title" data-i18n="modesTitle">Choose your kind of practice.</h2>
+          </div>
+          <div class="mode-grid">
+            <article class="mode-card mode-card-learn">
+              <span class="mode-number" aria-hidden="true">01</span>
+              <p class="card-kicker" data-i18n="learnCardKicker">LEARN MODE</p>
+              <h3 data-i18n="learnCardTitle">Small lessons. Useful habits.</h3>
+              <p data-i18n="learnCardDescription">Explore everyday scams, learn the warning signs, and try a few quick questions along the way.</p>
+              <ul class="topic-list" aria-label="Lesson topic examples" data-i18n-aria-label="lessonTopicsLabel">
+                <li data-i18n="topicMessages">Messages</li>
+                <li data-i18n="topicBanking">Banking &amp; UPI</li>
+                <li data-i18n="topicJobs">Job offers</li>
+                <li data-i18n="topicQr">QR codes</li>
+              </ul>
+              <a class="mode-link" href="#learn"><span data-i18n="learnCardLink">Explore Learn Mode</span><span aria-hidden="true">↗</span></a>
+            </article>
+            <article class="mode-card mode-card-play">
+              <span class="mode-number" aria-hidden="true">02</span>
+              <p class="card-kicker" data-i18n="gameCardKicker">GAME MODE</p>
+              <h3 data-i18n="gameCardTitle">Can you spot the scam?</h3>
+              <p data-i18n="gameCardDescription">Judge fictional emails and messages, then see the clues you caught—and the ones you missed.</p>
+              <ul class="topic-list" aria-label="Game feature preview" data-i18n-aria-label="gameFeaturesLabel">
+                <li data-i18n="gameFeatureLevels">Pick a difficulty</li>
+                <li data-i18n="gameFeatureFeedback">Instant feedback</li>
+                <li data-i18n="gameFeatureStreak">Build a streak</li>
+              </ul>
+              <a class="mode-link" href="#game"><span data-i18n="gameCardLink">Take a peek at the game</span><span aria-hidden="true">↗</span></a>
+            </article>
+          </div>
+        </section>
+      </section>
+
+      <section class="page-view" data-page="learn" aria-labelledby="learn-title" hidden>
+        <div class="page-intro">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="learnEyebrow">LEARN MODE · STAGE 3</span></p>
+          <h1 id="learn-title" data-i18n="learnTitle">Learn to recognize the signs.</h1>
+          <p class="page-lead" data-i18n="learnLead">Simple, practical lessons will help you understand how common online scams work and how to respond safely.</p>
+        </div>
+        <div id="learning-status" class="learning-status" role="status" aria-live="polite" hidden></div>
+        <div id="learning-app" class="learning-app"></div>
+        <noscript>
+          <p class="learning-noscript">Learn Mode needs JavaScript to show lessons and save your progress.</p>
+        </noscript>
+      </section>
+
+      <section class="page-view" data-page="game" aria-labelledby="game-title" hidden>
+        <div class="page-intro">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="gameEyebrow">GAME MODE · SCENARIO LIBRARY</span></p>
+          <h1 id="game-title" data-i18n="gameTitle">Can you spot what's off?</h1>
+          <p class="page-lead" data-i18n="gameLead">Practice with 60 fictional messages from everyday situations. Decide, then learn from each clue.</p>
+        </div>
+        <div id="game-status" class="game-status" role="status" aria-live="polite" hidden></div>
+        <div id="game-app" class="game-app"></div>
+        <noscript>
+          <p class="game-noscript">Game Mode needs JavaScript to run the scenario library.</p>
+        </noscript>
+      </section>
+
+      <section class="page-view" data-page="progress" aria-labelledby="progress-title" hidden>
+        <div class="page-intro">
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span><span data-i18n="progressEyebrow">YOUR LEARNING JOURNEY</span></p>
+          <h1 id="progress-title" data-i18n="progressTitle">See how far your awareness grows.</h1>
+          <p class="page-lead" data-i18n="progressLead">Your saved lessons and game rounds show how your scam-spotting skills are growing.</p>
+        </div>
+        <div id="progress-status" class="progress-status" role="status" aria-live="polite" hidden></div>
+        <div id="progress-app" class="progress-app"></div>
+        <noscript>
+          <p class="progress-noscript">The learning journey needs JavaScript to display saved progress.</p>
+        </noscript>
+      </section>
+    </main>
+
+    <div class="app-status" id="app-status" role="status" aria-live="polite" hidden></div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <span class="footer-brand">CHECK IT B4 YOU CLICK IT</span>
+        <span data-i18n="footerNote">A learning experience for safer digital choices.</span>
+      </div>
+    </footer>
+  </body>
+</html>
